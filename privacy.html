@@ -31,54 +31,51 @@
 <div class="wrap">
 <div class="card">
   <h1>Privacy Policy</h1>
-  <div class="updated">IntelliCash · Last updated: 2 June 2026</div>
+  <div class="updated">IntelliCash · Last updated: 24 December 2026</div>
 
   <p><strong>Developer:</strong> IntelliBun · <a href="mailto:intellicash1999@gmail.com">intellicash1999@gmail.com</a></p>
 
   <hr>
 
-  <h2>1. Information We Collect</h2>
-  <p><strong>Account data:</strong> Email address and display name collected when you sign in with Google or email/password via Firebase Authentication.</p>
-  <p><strong>Transaction data:</strong> Income and expense records, categories, amounts, dates, and notes you enter into the app. Stored in your personal account on Firebase Firestore.</p>
-  <p><strong>Receipt photos:</strong> Photos you capture or select from your gallery for receipt scanning. Photos are stored locally on your device. Premium users may additionally back up photos to Firebase Storage linked to their account.</p>
-  <p><strong>Usage data:</strong> App crash reports and basic analytics collected via Firebase Crashlytics and Firebase Analytics to improve app stability.</p>
-  <p><strong>Device data:</strong> Device type and OS version collected automatically by Firebase services.</p>
+  <h2>1. What Stays on Your Phone</h2>
+  <p><strong>Your records:</strong> Your transactions, budgets, savings goals, recurring payments, categories and accounts are saved on your phone. We don’t keep a copy on our server, so we can’t see them.</p>
+  <p><strong>Receipt photos:</strong> Saved on your phone. With Premium, a copy is also kept in our cloud storage (Firebase Storage) until you delete the photo or your account. We remove location and camera details from that copy.</p>
+  <p><strong>No bank login:</strong> We never ask for your bank login, and the app does not connect to your bank.</p>
 
-  <h2>2. How We Use Your Information</h2>
-  <ul>
-    <li>To provide and sync your financial records across sessions.</li>
-    <li>To process receipt OCR scanning via the <strong>Google Gemini API</strong> (available to free-trial and Premium users, subject to usage limits).</li>
-    <li>To manage your Premium subscription via RevenueCat.</li>
-    <li>To send you critical account notifications (e.g. subscription status).</li>
-    <li>To fix bugs and improve app performance.</li>
-  </ul>
+  <h2>2. Backups in Your Own Google Account</h2>
+  <p><strong>Google Drive backup:</strong> Only if you connect it. The app saves backup files in an IntelliCash folder in your own Google Drive, and can only open files it made itself. We can’t open your Drive. The backup files have no password, so keep your Google account safe.</p>
+  <p><strong>Android phone backup:</strong> If backup is on in your phone’s settings, Android may also keep a private copy of the app’s data in your Google account. You can turn this off in your phone’s settings.</p>
 
-  <h2>3. Data Sharing</h2>
-  <p>We do not sell your personal data. We share data only with:</p>
-  <ul>
-    <li><strong>Firebase (Google)</strong> — authentication, database, storage, analytics.</li>
-    <li><strong>RevenueCat</strong> — subscription management.</li>
-    <li><strong>Google Gemini API</strong> — receipt OCR text extraction. Images you scan are sent for processing only; they are not used to train Google's models and are not retained after processing.</li>
-    <li><strong>Advertising networks</strong> — the free version may display ads served by third-party ad networks, which may collect limited device/usage data to serve ads. Premium subscribers see no ads.</li>
-  </ul>
+  <h2>3. What We Receive</h2>
+  <p><strong>Account:</strong> Your name and email, to sign you in. Firebase Authentication (Google) handles sign-in. We never store your password.</p>
+  <p><strong>Purchases:</strong> Which plan you have and when it ends, linked to a random account number. Google Play takes the payment, and RevenueCat keeps track of the plan. We never see your card.</p>
+  <p><strong>Smart Scan:</strong> The receipt photo you scan is sent to the Google Gemini API to read the amount, date and shop. We don’t keep the copy sent for scanning. Google doesn’t use it to train its AI, but may keep it for a short time to check for misuse. We also count how many scans you use.</p>
+  <p><strong>Crash reports:</strong> If the app has a problem, Firebase Crashlytics sends us what went wrong, your phone model, Android version and random account number. We don’t put your records in it. Google keeps these reports for 90 days.</p>
+  <p><strong>Feedback:</strong> Your message, the screenshots you choose, your email, app version, phone system and language are sent to our support email. Please hide passwords and private details first.</p>
+  <p><strong>Safety check:</strong> Firebase App Check (Google Play Integrity) checks that the app is real and not a changed copy.</p>
 
-  <h2>4. Data Retention</h2>
-  <p>Your data is retained as long as your account is active. You may delete your account at any time from Settings, which permanently removes all your data from our servers within 30 days.</p>
+  <h2>4. Ads</h2>
+  <p>The free version shows ads from Google AdMob. Google receives your phone’s advertising ID, your IP address (which shows your rough location), taps on ads, and basic phone and crash information. We only ask for ads that are not based on your interests. We never give your records to advertisers. Premium and Ads Free show no ads.</p>
 
-  <h2>5. Security</h2>
-  <p>All data is transmitted over HTTPS. Firestore security rules ensure only you can access your own data. We do not store passwords — authentication is handled by Firebase.</p>
+  <h2>5. Who We Share With</h2>
+  <p>We never sell your data. We only use Google (Firebase, Gemini, AdMob and Google Play) and RevenueCat (purchases), and they get only what is described here. Their computers may be in another country.</p>
 
-  <h2>6. Children's Privacy</h2>
-  <p>IntelliCash is not directed at children under 13. We do not knowingly collect data from children under 13.</p>
+  <h2>6. Deleting Your Data</h2>
+  <p><strong>Delete everything:</strong> Go to Settings, then Delete Account. This removes your records from this phone, and your account, plan details and cloud photos from our server. We start right away. Google can take up to 180 days to clear its own safety copies.</p>
+  <p><strong>What is not removed:</strong> Backups in your own Google Drive (delete the IntelliCash folder yourself). Photos saved on your phone (they go when you uninstall the app). Purchase records kept by us, Google Play and RevenueCat. Feedback you sent us (ask us and we will delete it).</p>
+  <p><strong>Subscriptions:</strong> Deleting your account does not cancel a subscription. Cancel it in Google Play.</p>
 
-  <h2>7. Your Rights</h2>
-  <p>Depending on your country, you may have rights to access, correct, or delete your personal data. You can exercise most of these directly in the app (edit your profile, delete your account). For other requests, contact us at the email below.</p>
+  <h2>7. Keeping It Safe</h2>
+  <p>Everything the app sends is encrypted on the way (HTTPS). Our server does not let other users read your profile or plan. The records on your phone are protected by your phone’s screen lock, so please keep one on.</p>
 
-  <h2>8. Changes to This Policy</h2>
-  <p>We may update this Privacy Policy from time to time. Material changes will be reflected by the "Last updated" date above.</p>
+  <h2>8. Your Choices</h2>
+  <p>In Settings you can export your records to Excel, change your name, or delete your account at any time. You may have more rights in your country. Email us and we will help.</p>
 
-  <h2>9. Contact</h2>
-  <p>For privacy questions, contact us at: <a href="mailto:intellicash1999@gmail.com">intellicash1999@gmail.com</a></p>
+  <h2>9. Children</h2>
+  <p>IntelliCash is not made for children under 13, and we don’t knowingly collect their data.</p>
+
+  <h2>10. Changes and Contact</h2>
+  <p>When this policy changes, we update the date at the top. Questions? Email <a href="mailto:intellicash1999@gmail.com">intellicash1999@gmail.com</a>.</p>
 </div>
 <div class="footer">© 2026 IntelliCash</div>
 </div>
