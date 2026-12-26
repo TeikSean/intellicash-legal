@@ -31,7 +31,7 @@
 <div class="wrap">
 <div class="card">
   <h1>Privacy Policy</h1>
-  <div class="updated">IntelliCash · Last updated: 24 December 2026</div>
+  <div class="updated">IntelliCash · Last updated: 26 December 2026</div>
 
   <p><strong>Developer:</strong> IntelliBun · <a href="mailto:intellicash1999@gmail.com">intellicash1999@gmail.com</a></p>
 
@@ -49,7 +49,9 @@
   <h2>3. What We Receive</h2>
   <p><strong>Account:</strong> Your name and email, to sign you in. Firebase Authentication (Google) handles sign-in. We never store your password.</p>
   <p><strong>Purchases:</strong> Which plan you have and when it ends, linked to a random account number. Google Play takes the payment, and RevenueCat keeps track of the plan. We never see your card.</p>
-  <p><strong>Smart Scan:</strong> The receipt photo you scan is sent to the Google Gemini API to read the amount, date and shop. We don’t keep the copy sent for scanning. Google doesn’t use it to train its AI, but may keep it for a short time to check for misuse. We also count how many scans you use.</p>
+  <p><strong>Smart Scan:</strong> The receipt photo or payment screenshot you scan goes through our server to the Google Gemini API, which reads the shop, amount, date and time. A screenshot may also show names and your balance. We remove hidden details, such as location, before it goes to Google.</p>
+  <p><strong>PDF statements (Premium):</strong> Your phone opens the PDF, and the file itself never leaves your phone. The app sends only the words on the pages it reads, or a picture of a page when its words can’t be read. These can include your name, account number, balance and payments. If the PDF has a password, it is used only on your phone and never sent or saved.</p>
+  <p><strong>After a scan:</strong> We don’t keep the copy sent for scanning. Google doesn’t use it to train its AI, but may keep it for a short time to check for misuse or to follow the law. The payments you save are kept on your phone, like your other records. We also count how many pictures and PDFs you scan.</p>
   <p><strong>Crash reports:</strong> If the app has a problem, Firebase Crashlytics sends us what went wrong, your phone model, Android version and random account number. We don’t put your records in it. Google keeps these reports for 90 days.</p>
   <p><strong>Feedback:</strong> Your message, the screenshots you choose, your email, app version, phone system and language are sent to our support email. Please hide passwords and private details first.</p>
   <p><strong>Safety check:</strong> Firebase App Check (Google Play Integrity) checks that the app is real and not a changed copy.</p>
